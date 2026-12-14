@@ -1,1 +1,35 @@
-# Technical-Projects-Portfolio
+
+
+Technical Projects Portfolio
+
+A collection of my independent research, computational experiments, software development and engineering projects.
+
+I use this portfolio to document my technical interests, experiments, learning process and project development.
+
+1. Physics & Machine Learning Research
+
+Physics-Informed Neural Networks vs Conventional Artificial Neural Networks
+
+An independent research project investigating the application of neural networks to physical systems, comparing conventional data-driven ANNs with physics-informed approaches.
+
+Repository: Physics-ML-Research
+
+2. Computational & 3D Modelling
+
+Independent computational and 3D modelling projects exploring geometry, visualisation and programming.
+
+Repository: 3D Modelling
+
+3. Software Development
+
+Programming projects and independent software experiments developed using Python, Dart and other technologies.
+
+Repository: Software Projects
+
+4. Robotics & Hardware
+
+Experiments involving electronics, hardware prototyping and robotics.
+
+Repository: Robotics Projects
+
+This portfolio is continuously evolving as I develop new projects and explore different areas of science and technology.
