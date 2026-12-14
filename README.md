@@ -22,7 +22,7 @@ Repository: 3D Modelling
 
 3. Software Development
 
-Programming projects and independent software experiments developed using Python, Dart and other technologies.
+Programming projects and independent software experiments developed using Python, Dart and other technologies but mainly consist of the CS50 coursework that I did.
 
 Repository: Software Projects
 
